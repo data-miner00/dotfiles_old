@@ -1,0 +1,13 @@
+{
+  "lazy.nvim plugin spec": {
+    "prefix": "lazy",
+    "body": [
+      "return {",
+      "\t\"${1:author/plugin}\",",
+      "\tevent = \"${2:VeryLazy}\",",
+      "\topts = {$0},",
+      "}"
+    ],
+    "description": "lazy.nvim plugin spec"
+  }
+}
