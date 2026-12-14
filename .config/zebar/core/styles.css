@@ -48,7 +48,8 @@ body,
 
 .app {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
   align-items: center;
   height: 100%;
   padding: 0px 20px;
@@ -103,6 +104,13 @@ body,
 .battery,
 .keyboard {
   margin-right: 20px;
+}
+
+.network {
+  max-width: 16ch;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 
 .workspaces {

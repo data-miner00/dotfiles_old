@@ -239,7 +239,10 @@
               )}
 
               {output.network && (
-                <div className="network">
+                <div
+                  className="network"
+                  title={output.network.defaultGateway?.ssid}
+                >
                   {getNetworkIcon(output.network)}
                   {output.network.defaultGateway?.ssid}
                 </div>
