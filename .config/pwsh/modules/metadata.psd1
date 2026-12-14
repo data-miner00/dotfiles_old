@@ -21,7 +21,8 @@
         "Set-PreviousLocation",
         "keybinds",
         "Get-HistoryWithTimestamp",
-        "aliases"
+        "aliases",
+        "Generate-Parentheses"
     )
 }
 

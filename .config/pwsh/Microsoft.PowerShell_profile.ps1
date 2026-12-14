@@ -46,6 +46,7 @@ Import-Module -Name $PSModuleFolder\Get-HistoryWithTimestamp.psm1
 Import-Module -Name $PSModuleFolder\aliases.psm1
 Import-Module -Name $PSModuleFolder\Show-LoremIpsum.psm1
 Import-Module -Name $PSModuleFolder\Get-DeviceInfo.psm1
+Import-Module -Name $PSModuleFolder\Generate-Parentheses.psm1 -DisableNameChecking
 
 Set-Alias -Name ln -Value New-Symlink
 Set-Alias -Name np -Value notepad.exe
