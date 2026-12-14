@@ -22,3 +22,4 @@
 #|.gitconfig|~/.gitconfig.sample|copy|
 |.config/git|~/.git|symlink|
 |.ideavimrc|~/.ideavimrc|symlink|
+#|.wslconfig|~/.wslconfig|symlink|
