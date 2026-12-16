@@ -24,3 +24,4 @@
 |.config/git|~/.git|symlink|
 |.ideavimrc|~/.ideavimrc|symlink|
 #|.wslconfig|~/.wslconfig|symlink|
+|.config/psmux/.psmux.conf|~/.psmux.conf|symlink|
