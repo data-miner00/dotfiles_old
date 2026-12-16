@@ -25,3 +25,4 @@
 |.ideavimrc|~/.ideavimrc|symlink|
 #|.wslconfig|~/.wslconfig|symlink|
 |.config/psmux/.psmux.conf|~/.psmux.conf|symlink|
+|.config/claude/CLAUDE.md|~/.claude/CLAUDE.md|symlink|
