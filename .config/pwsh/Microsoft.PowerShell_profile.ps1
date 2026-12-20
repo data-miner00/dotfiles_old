@@ -148,6 +148,10 @@ if (Get-Command az -ErrorAction SilentlyContinue) {
     }
 }
 
+Set-PSReadLineOption -EditMode Emacs
+# Set-PSReadLineOption -PredictionSource HistoryAndPlugin
+# Set-PSReadLineOption -PredictionViewStyle ListView
+
 # Press Tab will show all list of possible commands
 Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete
 
